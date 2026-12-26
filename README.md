@@ -95,3 +95,10 @@ Para parar o banco: `docker compose stop`. Para apagar o banco **e os dados**: `
 ## Sobre o desenvolvimento
 
 Projeto desenvolvido por mim, com o Claude como mentor para orientar o estudo e revisar o que escrevi. O código é meu.
+
+### Observações:
+- Mensagem: 
+   - chore: para manutenção
+   - refactor: para reorganizar código
+   - docs: para documentação
+      - Exemplo do estilo: docs: preencher decisões técnicas no README.
