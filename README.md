@@ -98,6 +98,7 @@ Projeto desenvolvido por mim, com o Claude como mentor para orientar o estudo e 
 
 ### Observações:
 - Mensagem: 
+   - feat: novos desenvolvimentos
    - chore: para manutenção
    - refactor: para reorganizar código
    - docs: para documentação
