@@ -74,10 +74,10 @@ Para parar o banco: `docker compose stop`. Para apagar o banco **e os dados**: `
 
 ## Decisões técnicas
 
-- **Fonte dos dados:** API SGS do Banco Central, série diária de dólar. Série utilizada: **[PREENCHER: número e nome oficial no catálogo do SGS]**.
+- **Fonte dos dados:** API SGS do Banco Central, série diária de dólar. Série utilizada: **Taxa de câmbio - Livre - Dólar americano (venda) - diário | Série 1 | PTAX**.
 - **`requests` direto, sem `python-bcb`:** a biblioteca `python-bcb` existe, mas não foi usada porque quero aprender a criar do zero.
 - **Limite da API:** em séries diárias, a janela de consulta é de no máximo 10 anos. Acima disso a API responde HTTP 406. A carga histórica precisa ser feita em janelas.
-- **Imagem do PostgreSQL:** versão fixada (nunca `latest`). Versão 18.7 'atual', mas não é a latest, que pode ter erros.
+- **Imagem do PostgreSQL:** versão fixada (nunca `latest`). Versão 18.7 para fixar a versão atual, mas que não é a `latest`, que atualiza automaticamente para versões maiores e pode travar o projeto.
 - **Volume do PostgreSQL 18:** o volume aponta para `/var/lib/postgresql` (e não `/var/lib/postgresql/data`, caminho das versões 17 e anteriores).
 - **Credenciais:** ficam no `.env` (fora do Git). O `.env.example` documenta as variáveis necessárias. O Compose usa a sintaxe `:?` para falhar de forma visível quando uma variável falta.
 - **Erros de conexão:** o script sinaliza falha ao sistema operacional (código de saída diferente de zero), para que um agendador perceba que a execução falhou.
